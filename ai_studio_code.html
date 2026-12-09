@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajshree Tours & Travels | International Flights, Tours & Online Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #0b2545;
+      --navy-dark: #071930;
+      --emerald: #0f4c3a;
+      --gold: #f5b32f;
+      --gold-hover: #e09f1f;
+      --cream: #f8fafc;
+      --white: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 12px 30px rgba(11, 37, 69, 0.12);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background-color: var(--cream);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Top Announcement Bar */
+    .top-bar {
+      background: var(--navy-dark);
+      color: var(--white);
+      font-size: 0.85rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(245, 179, 47, 0.3);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .top-badge {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .top-contact {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .top-contact a:hover {
+      color: var(--gold);
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--emerald));
+      border: 2px solid var(--gold);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .logo-text h2 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .logo-text span {
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--emerald);
+      font-weight: 600;
+      display: block;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+      align-items: center;
+    }
+
+    nav ul li a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--navy);
+      transition: color 0.2s;
+    }
+
+    nav ul li a:hover {
+      color: var(--gold-hover);
+    }
+
+    .nav-cta {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--navy);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy-dark);
+      box-shadow: 0 6px 18px rgba(245, 179, 47, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-navy:hover {
+      background: var(--emerald);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid var(--white);
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+
+    .btn-outline-dark:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.85rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(120deg, rgba(7, 25, 48, 0.9), rgba(15, 76, 58, 0.82)),
+        url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--white);
+      padding: 85px 0 95px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(245, 179, 47, 0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-tagline {
+      font-size: 1.25rem;
+      font-style: italic;
+      color: #e2e8f0;
+      margin-bottom: 14px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 600px;
+      margin-bottom: 26px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: #f1f5f9;
+    }
+
+    .hero-highlights span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Quick Flight & Group Card in Hero */
+    .hero-card {
+      background: var(--white);
+      color: var(--text);
+      padding: 28px;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+      border-top: 5px solid var(--gold);
+    }
+
+    .hero-card h3 {
+      color: var(--navy);
+      font-size: 1.45rem;
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    .discount-banner {
+      background: linear-gradient(90deg, #fff7e0, #fef3c7);
+      border: 1px dashed var(--gold-hover);
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: #78350f;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section {
+      padding: 75px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--emerald);
+      background: #e6f4ef;
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+    }
+
+    /* Focus Banner: International Flights & Group Discounts */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .focus-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      border-bottom: 4px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .focus-icon {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+
+    .focus-card h3 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+
+    .focus-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    /* Services Grid */
+    .services-bg {
+      background: #ffffff;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      background: var(--white);
+    }
+
+    .service-card .icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: var(--navy);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.08rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* Featured International Destinations & Tours */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
+    }
+
+    .package-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .package-img {
+      height: 190px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .package-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      padding: 4px 12px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .package-body {
+      padding: 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .package-body h3 {
+      color: var(--navy);
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .package-body p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    /* Why Choose Us */
+    .why-section {
+      background: linear-gradient(135deg, var(--navy), var(--emerald));
+      color: var(--white);
+    }
+
+    .why-section .section-header h2 {
+      color: var(--white);
+    }
+
+    .why-section .section-header p {
+      color: #cbd5e1;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .why-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 24px;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .why-card .why-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+      color: var(--gold);
+    }
+
+    .why-card h4 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      font-size: 0.88rem;
+      color: #dbeafe;
+    }
+
+    /* Online Booking Form Section */
+    .booking-wrapper {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .booking-form-card {
+      background: var(--white);
+      padding: 34px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 5px solid var(--navy);
+    }
+
+    .form-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+      background: var(--cream);
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--navy);
+    }
+
+    .group-alert {
+      display: none;
+      grid-column: 1 / -1;
+      background: #dcfce7;
+      border: 1px solid #16a34a;
+      color: #166534;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .booking-info-card {
+      background: var(--navy);
+      color: var(--white);
+      padding: 32px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .booking-info-card h3 {
+      color: var(--gold);
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 22px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-list li {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 14px 16px;
+      border-radius: 10px;
+    }
+
+    .contact-list strong {
+      display: block;
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    /* Confirmation Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 25, 48, 0.75);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-box {
+      background: var(--white);
+      max-width: 520px;
+      width: 100%;
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+
+    .modal-box h3 {
+      color: var(--emerald);
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .summary-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: left;
+      font-size: 0.9rem;
+      margin: 16px 0;
+      white-space: pre-line;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      padding: 50px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-bottom: 34px;
+    }
+
+    .footer-grid h4 {
+      color: var(--gold);
+      margin-bottom: 14px;
+      font-size: 1.1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .booking-wrapper {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 18px 24px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+      nav.open {
+        display: block;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+      .nav-cta {
+        display: none;
+      }
+      .mobile-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-badge">
+        ✈️ Specialist in International Flight Tickets &amp; Tours | 🎉 Special Group Travel Discounts!
+      </div>
+      <div class="top-contact">
+        <a href="tel:+919359553883">📞 +91 93595 53883</a>
+        <a href="mailto:rajvardhan0816@gmail.com">✉️ rajvardhan0816@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">
+        <div class="logo-icon">R</div>
+        <div class="logo-text">
+          <h2>Rajshree</h2>
+          <span>Tours &amp; Travels</span>
+        </div>
+      </a>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#international">International Flights &amp; Tours</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#booking">Online Booking</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#booking" class="btn btn-primary btn-sm">Book Online</a>
+        <a href="tel:+919359553883" class="btn btn-navy btn-sm">Call Now</a>
+      </div>
+
+      <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-pill">🌍 International Flights &amp; Global Tours Specialist</span>
+        <h1>Rajshree <span>Tours &amp; Travels</span></h1>
+        <div class="hero-tagline">"Your Journey, Our Responsibility"</div>
+        <p>
+          At Rajshree Tours &amp; Travels, we believe every journey should be comfortable, memorable, and hassle-free.
+          We mainly focus on <strong>International Flight Ticket Bookings</strong> and <strong>International &amp; Domestic Tour Packages</strong>—with exclusive <strong>Group Travel Discounts</strong> for families, friends, and corporate groups.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#booking" class="btn btn-primary">✈️ Book Flight or Tour Online</a>
+          <a href="#international" class="btn btn-outline">🌍 Explore International Deals</a>
+          <a href="mailto:rajvardhan0816@gmail.com?subject=Travel%20Inquiry%20-%20Rajshree%20Tours%20%26%20Travels" class="btn btn-outline">✉️ Email Us</a>
+        </div>
+
+        <div class="hero-highlights">
+          <span>✔ International Air Tickets</span>
+          <span>✔ Group Travel Discounts</span>
+          <span>✔ End-to-End Travel Support</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Plan Your Next Trip Today</h3>
+        <p>"From Booking to Homecoming — We Travel With You."</p>
+        <div class="discount-banner">
+          🎁 <strong>Group Discount Offer:</strong> Traveling with 4 or more people? Unlock special discounted fares on international flights &amp; group tours!
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <button class="btn btn-primary" onclick="quickSelectService('International Flight Ticket')">✈️ Book International Flight</button>
+          <button class="btn btn-navy" onclick="quickSelectService('Group Tour Package (Discount)')">👥 Claim Group Tour Discount</button>
+          <button class="btn btn-outline-dark" onclick="quickSelectService('Domestic / International Tour')">🏖️ Book Holiday Package</button>
+          <a href="tel:+919359553883" class="btn btn-outline-dark">📞 Call: 93595 53883</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Focus: International Flights, Tours & Group Discounts -->
+  <section id="international">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Core Focus</span>
+        <h2>International Flight Tickets, Tours &amp; Group Discounts</h2>
+        <p>Travel Smart. Travel with Rajshree Tours &amp; Travels. We specialize in seamless global travel and affordable group packages.</p>
+      </div>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <div>
+            <div class="focus-icon">🛫</div>
+            <h3>International Flight Tickets</h3>
+            <p>
+              Our primary specialty! Get competitive airfares, convenient layovers, baggage guidance, and instant ticket reservations for USA, Europe, UK, Dubai, Singapore, Thailand, Australia, Canada, and more.
+            </p>
+          </div>
+          <button class="btn btn-navy" onclick="quickSelectService('International Flight Ticket')">Book International Flight</button>
+        </div>
+
+        <div class="focus-card">
+          <div>
+            <div class="focus-icon">🌐</div>
+            <h3>Curated International &amp; Domestic Tours</h3>
+            <p>
+              Customized holiday itineraries covering flights, comfortable hotels, sightseeing, and transfers. Whether it's a family holiday or a dream international vacation, we manage every detail.
+            </p>
+          </div>
+          <button class="btn btn-navy" onclick="quickSelectService('International Tour Package')">Book Tour Package</button>
+        </div>
+
+        <div class="focus-card">
+          <div>
+            <div class="focus-icon">🎉</div>
+            <h3>Special Group Travel Discounts</h3>
+            <p>
+              Traveling together saves more! Enjoy exclusive group discounts on flight bookings and tour packages for family reunions, student trips, friend circles, and corporate teams (4+ travelers).
+            </p>
+          </div>
+          <button class="btn btn-primary" onclick="quickSelectGroup()">Get Group Discount Quote</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular International Tour Packages -->
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Popular Destinations</span>
+        <h2>Top International Flight &amp; Tour Destinations</h2>
+        <p>Click any destination below to pre-fill your online booking request.</p>
+      </div>
+
+      <div class="packages-grid">
+        <div class="package-card">
+          <div class="package-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80');">
+            <span class="package-badge">Best Seller • Group Discount</span>
+          </div>
+          <div class="package-body">
+            <div>
+              <h3>Dubai &amp; Abu Dhabi</h3>
+              <p>Return international flights, 4-star hotel stay, Burj Khalifa, Desert Safari &amp; Marina Cruise.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="quickSelectDestination('Dubai & Abu Dhabi')">Book Dubai Trip</button>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img" style="background-image: url('https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80');">
+            <span class="package-badge">Family Favorite</span>
+          </div>
+          <div class="package-body">
+            <div>
+              <h3>Singapore &amp; Malaysia</h3>
+              <p>International air tickets, Sentosa Island, Universal Studios, city tours &amp; hotel accommodation.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="quickSelectDestination('Singapore & Malaysia')">Book Singapore Trip</button>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80');">
+            <span class="package-badge">Europe Flights &amp; Tours</span>
+          </div>
+          <div class="package-body">
+            <div>
+              <h3>Europe &amp; Switzerland</h3>
+              <p>Multi-city international flights, customized Europe itineraries, rail passes &amp; guided tours.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="quickSelectDestination('Europe & Switzerland')">Book Europe Trip</button>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80');">
+            <span class="package-badge">Group Deals Available</span>
+          </div>
+          <div class="package-body">
+            <div>
+              <h3>Bali, Thailand &amp; Maldives</h3>
+              <p>Beach resorts, island hopping, affordable flights, and special pricing for group travelers.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="quickSelectDestination('Bali / Thailand / Maldives')">Book Island Trip</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services -->
+  <section class="services-bg" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Services</span>
+        <h2>Complete Travel Solutions Under One Roof</h2>
+        <p>Everything from flight tickets and train reservations to hotels and customized tours.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon-box">✈️</div>
+          <h3>Flight Ticket Reservations</h3>
+          <p>Main focus on International Flight Tickets as well as Domestic Flights with best available fares.</p>
+          <button class="btn btn-outline-dark btn-sm" onclick="quickSelectService('International Flight Ticket')">Book Flight</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">🌍</div>
+          <h3>Domestic &amp; International Tour Packages</h3>
+          <p>Curated holiday packages across India and worldwide destinations tailored to your schedule.</p>
+          <button class="btn btn-outline-dark btn-sm" onclick="quickSelectService('International Tour Package')">Explore Tours</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">👥</div>
+          <h3>Group Tours &amp; Customized Plans</h3>
+          <p>Enjoy special discounts for group travelers along with fully customized group itineraries.</p>
+          <button class="btn btn-primary btn-sm" onclick="quickSelectGroup()">Claim Group Discount</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">👨‍👩‍👧‍👦</div>
+          <h3>Family Tours &amp; Vacation Packages</h3>
+          <p>Stress-free, comfortable vacation plans designed for kids, parents, and senior citizens.</p>
+          <button class="btn btn-outline-dark btn-sm" onclick="quickSelectService('Family Vacation Package')">Plan Family Trip</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">🏨</div>
+          <h3>Hotel Bookings &amp; Accommodation</h3>
+          <p>Handpicked budget hotels, luxury resorts, and convenient stays near major attractions.</p>
+          <button class="btn btn-outline-dark btn-sm" onclick="quickSelectService('Hotel Booking')">Book Hotel</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">🚆</div>
+          <h3>Train Ticket Reservations</h3>
+          <p>Fast and reliable train ticket booking assistance for comfortable domestic rail journeys.</p>
+          <button class="btn btn-outline-dark btn-sm" onclick="quickSelectService('Train Ticket Booking')">Book Train</button>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">💰</div>
+          <h3>Affordable Travel Solutions</h3>
+          <p>Smart, budget-friendly travel options crafted for every budget without compromising comfort.</p>
+          <a href="mailto:rajvardhan0816@gmail.com?subject=Budget%20Travel%20Quote" class="btn btn-outline-dark btn-sm">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="background: rgba(245,179,47,0.2); color: var(--gold);">Why Choose Us?</span>
+        <h2>Your Trusted Travel Partner for Memorable Journeys</h2>
+        <p>"From Booking to Homecoming — We Travel With You."</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🛡️</div>
+          <h4>Professional &amp; Reliable Service</h4>
+          <p>Transparent bookings, verified partners, and dependable guidance at every step.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💺</div>
+          <h4>Comfortable Travel Experiences</h4>
+          <p>Smooth flight connections, quality stays, and thoughtfully paced itineraries.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🏷️</div>
+          <h4>Competitive &amp; Affordable Pricing</h4>
+          <p>Great airfare deals, budget-friendly options, plus extra savings on group travel.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🗺️</div>
+          <h4>Personalized Travel Planning</h4>
+          <p>Every itinerary is tailored around your preferences, dates, and budget.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🎧</div>
+          <h4>End-to-End Travel Support</h4>
+          <p>Dedicated assistance from initial inquiry until you safely return home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online Booking & Contact Section -->
+  <section id="booking">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Online Booking</span>
+        <h2>Book Flights, Tours, Hotels &amp; Trains Online</h2>
+        <p>Fill out the online booking form below. Groups of 4+ travelers automatically qualify for our Group Discount!</p>
+      </div>
+
+      <div class="booking-wrapper">
+        <!-- Online Booking Form -->
+        <div class="booking-form-card">
+          <div class="form-tabs">
+            <button type="button" class="tab-btn active" onclick="setBookingTab(this, 'International Flight Ticket')">✈️ International Flights</button>
+            <button type="button" class="tab-btn" onclick="setBookingTab(this, 'International Tour Package')">🌍 Tour Packages</button>
+            <button type="button" class="tab-btn" onclick="setBookingTab(this, 'Group Tour Package (Discount)')">👥 Group Discount</button>
+            <button type="button" class="tab-btn" onclick="setBookingTab(this, 'Hotel Booking')">🏨 Hotels</button>
+            <button type="button" class="tab-btn" onclick="setBookingTab(this, 'Train Ticket Booking')">🚆 Trains</button>
+          </div>
+
+          <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="serviceType">Booking Type *</label>
+                <select id="serviceType" required>
+                  <option value="International Flight Ticket">International Flight Ticket</option>
+                  <option value="Domestic Flight Ticket">Domestic Flight Ticket</option>
+                  <option value="International Tour Package">International Tour Package</option>
+                  <option value="Domestic Tour Package">Domestic Tour Package</option>
+                  <option value="Group Tour Package (Discount)">Group Tour Package (With Discount)</option>
+                  <option value="Family Vacation Package">Family Vacation Package</option>
+                  <option value="Hotel Booking">Hotel Booking</option>
+                  <option value="Train Ticket Booking">Train Ticket Booking</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="travelers">Number of Travelers *</label>
+                <input type="number" id="travelers" min="1" max="100" value="1" required oninput="checkGroupDiscount()" />
+              </div>
+
+              <div class="group-alert" id="groupDiscountBanner">
+                🎉 Group Discount Unlocked! Because you are booking for 4 or more travelers, you are eligible for special group pricing.
+              </div>
+
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="phone" placeholder="e.g. +91 98765 43210" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email Address *</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="fromCity">Departure City *</label>
+                <input type="text" id="fromCity" placeholder="e.g. Mumbai / Delhi / Pune" required />
+              </div>
+
+              <div class="form-group">
+                <label for="destination">Destination *</label>
+                <input type="text" id="destination" placeholder="e.g. Dubai, London, Singapore, USA" required />
+              </div>
+
+              <div class="form-group">
+                <label for="departDate">Departure Date *</label>
+                <input type="date" id="departDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="returnDate">Return Date (Optional)</label>
+                <input type="date" id="returnDate" />
+              </div>
+
+              <div class="form-group">
+                <label for="cabinClass">Class / Hotel Preference</label>
+                <select id="cabinClass">
+                  <option value="Economy / Standard">Economy / Standard</option>
+                  <option value="Premium Economy / 4-Star">Premium Economy / 4-Star</option>
+                  <option value="Business Class / 5-Star">Business Class / 5-Star</option>
+                  <option value="Budget / Best Value">Budget / Best Value</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="notes">Additional Details / Special Requests</label>
+                <textarea id="notes" rows="3" placeholder="Mention flexible dates, baggage needs, visa/hotel requirements, or group details..."></textarea>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+                  ✅ Confirm &amp; Submit Online Booking Request
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact Card -->
+        <div class="booking-info-card" id="contact">
+          <h3>Contact Rajshree Tours &amp; Travels</h3>
+          <p style="color: #cbd5e1; font-size: 0.92rem;">
+            Need urgent international flight tickets, group tour quotes, or further information? Reach us directly using the buttons below.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <strong>Call / WhatsApp Us Today</strong>
+              <a href="tel:+919359553883" style="font-size: 1.2rem; font-weight: 700;">+91 93595 53883</a>
+            </li>
+            <li>
+              <strong>Email for Further Information</strong>
+              <a href="mailto:rajvardhan0816@gmail.com" style="font-size: 1.02rem; font-weight: 600; word-break: break-all;">rajvardhan0816@gmail.com</a>
+            </li>
+            <li>
+              <strong>Special Offer</strong>
+              <span>Exclusive discounts on Group Bookings (Families, Friends &amp; Corporate Groups)</span>
+            </li>
+          </ul>
+
+          <div class="contact-buttons">
+            <a href="tel:+919359553883" class="btn btn-primary">📞 Call 93595 53883 Now</a>
+            <a href="https://wa.me/919359553883?text=Hello%20Rajshree%20Tours%20%26%20Travels%2C%20I%20would%20like%20information%20about%20international%20flights%20and%20tours." target="_blank" rel="noopener" class="btn btn-outline">💬 Chat on WhatsApp</a>
+            <a href="mailto:rajvardhan0816@gmail.com?subject=Further%20Information%20-%20Rajshree%20Tours%20%26%20Travels" class="btn btn-outline">✉️ Email: rajvardhan0816@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Rajshree Tours &amp; Travels</h4>
+          <p style="font-size: 0.9rem;">
+            "Your Journey, Our Responsibility."<br />
+            Your trusted travel partner specializing in International Flight Tickets, Domestic &amp; International Tours, Group Discounts, Hotels, and Train Bookings.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#international">International Flights &amp; Tours</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#booking">Online Booking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Details</h4>
+          <ul class="footer-links">
+            <li>📞 Phone: <a href="tel:+919359553883">+91 93595 53883</a></li>
+            <li>✉️ Email: <a href="mailto:rajvardhan0816@gmail.com">rajvardhan0816@gmail.com</a></li>
+            <li>🌍 Domestic &amp; International Tours</li>
+            <li>🎉 Group Travel Discounts Available</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Rajshree Tours &amp; Travels. All rights reserved.</span>
+        <span>From Booking to Homecoming — We Travel With You.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Confirmation Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-box">
+      <h3>🎉 Booking Request Ready!</h3>
+      <p style="color: var(--muted); font-size: 0.92rem;">
+        Your booking details have been prepared. Click below to send this request directly to our team via <strong>Email</strong> or <strong>WhatsApp</strong> for instant processing.
+      </p>
+      <div class="summary-box" id="bookingSummary"></div>
+      <div class="modal-actions">
+        <a id="sendEmailBtn" href="#" class="btn btn-primary">✉️ Send via Email</a>
+        <a id="sendWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-navy">💬 Send via WhatsApp</a>
+        <button type="button" class="btn btn-outline-dark" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Set current year in footer and minimum date to today
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('departDate').setAttribute('min', today);
+    document.getElementById('returnDate').setAttribute('min', today);
+
+    function toggleMenu() {
+      document.getElementById('mainNav').classList.toggle('open');
+    }
+
+    function checkGroupDiscount() {
+      const count = parseInt(document.getElementById('travelers').value, 10) || 1;
+      const banner = document.getElementById('groupDiscountBanner');
+      banner.style.display = count >= 4 ? 'block' : 'none';
+    }
+
+    function setBookingTab(button, serviceValue) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+      document.getElementById('serviceType').value = serviceValue;
+      if (serviceValue.includes('Group')) {
+        const travelersInput = document.getElementById('travelers');
+        if (parseInt(travelersInput.value, 10) < 4) {
+          travelersInput.value = 4;
+        }
+        checkGroupDiscount();
+      }
+    }
+
+    function quickSelectService(serviceName) {
+      document.getElementById('serviceType').value = serviceName;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('fullName').focus();
+    }
+
+    function quickSelectGroup() {
+      document.getElementById('serviceType').value = 'Group Tour Package (Discount)';
+      document.getElementById('travelers').value = 5;
+      checkGroupDiscount();
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('fullName').focus();
+    }
+
+    function quickSelectDestination(dest) {
+      document.getElementById('serviceType').value = 'International Tour Package';
+      document.getElementById('destination').value = dest;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('fullName').focus();
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+
+      const serviceType = document.getElementById('serviceType').value;
+      const travelers = parseInt(document.getElementById('travelers').value, 10) || 1;
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const fromCity = document.getElementById('fromCity').value.trim();
+      const destination = document.getElementById('destination').value.trim();
+      const departDate = document.getElementById('departDate').value;
+      const returnDate = document.getElementById('returnDate').value || 'Not specified';
+      const cabinClass = document.getElementById('cabinClass').value;
+      const notes = document.getElementById('notes').value.trim() || 'None';
+      const refId = 'RTT-' + Math.floor(100000 + Math.random() * 900000);
+      const groupStatus = travelers >= 4 ? 'YES (Eligible for Group Discount)' : 'Standard Individual/Small Booking';
+
+      const summaryText =
+`Booking Reference: ${refId}
+Service: ${serviceType}
+Name: ${fullName}
+Phone: ${phone}
+Customer Email: ${email}
+From: ${fromCity}
+Destination: ${destination}
+Departure Date: ${departDate}
+Return Date: ${returnDate}
+Travelers: ${travelers}
+Group Discount Status: ${groupStatus}
+Class / Hotel Preference: ${cabinClass}
+Notes: ${notes}`;
+
+      document.getElementById('bookingSummary').textContent = summaryText;
+
+      const emailSubject = encodeURIComponent(`New Online Booking (${refId}) - ${serviceType} - ${fullName}`);
+      const emailBody = encodeURIComponent(`Hello Rajshree Tours & Travels,\n\nPlease find my online booking request below:\n\n${summaryText}\n\nThank you!`);
+      document.getElementById('sendEmailBtn').href = `mailto:rajvardhan0816@gmail.com?subject=${emailSubject}&body=${emailBody}`;
+
+      const waText = encodeURIComponent(`Hello Rajshree Tours & Travels, here is my online booking request:\n\n${summaryText}`);
+      document.getElementById('sendWhatsappBtn').href = `https://wa.me/919359553883?text=${waText}`;
+
+      document.getElementById('bookingModal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('bookingModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
